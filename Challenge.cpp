@@ -8,7 +8,7 @@ int main()
     string studentName = "Ahmad";
     int grade1 = 85;
     int grade2 = 90;
-    int grade3 = 80;
+    int grade3 = 86;
 
     cout << "Student: " << studentName << endl;
     cout << "Grade 1: " << grade1 << endl;
